@@ -8,7 +8,7 @@ Execute `node build.mjs` na raiz e sirva a pasta `dist` por um servidor HTTP (po
 
 ## Publicação na Vercel
 
-Importe este repositório. As configurações de compilação e saída estão em `vercel.json`. O script gera HTML estático, robots.txt e sitemap.xml. Configure a variável de ambiente `SITE_URL` com o domínio definitivo, incluindo https://, se ele for diferente do domínio de produção fornecido pela Vercel. Use um único domínio canônico.
+Importe este repositório. As configurações de compilação e saída estão em `vercel.json`. O script gera HTML estático, robots.txt e sitemap.xml. O endereço canônico oficial é https://escoladepiscineiros.academianinja.com.br/. O HTML, os dados estruturados, o sitemap e o robots.txt usam esse domínio em todas as compilações, independentemente do domínio do ambiente de publicação.
 
 ## Revisão comercial
 
